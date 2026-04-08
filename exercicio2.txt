@@ -1,0 +1,32 @@
+algoritmo "exercicio2_vetor"
+var
+ vetor: vetor [1..10] de inteiro 
+ i, soma: inteiro
+ media: real 
+
+inicio 
+  soma <- 0
+  para i de 1 ate 10 faca
+    escreva("Digite um numero:")
+    leia (vetor [1])
+  fimpara
+
+  escreva("Elementos nos indices impares: ")
+  para 1 de 1 ate 10 faca
+    se 1 mod 2 <> 0 entao 
+      escreva (vetor [i], "")
+    fimse
+  fimpara
+  
+  escreva("Elementos pares: ")
+  para i de 1 ate 10 faca
+    se vetor [i] mod 2 =0 entao 
+      escreva (vetor [i], " ")
+    fimse
+  fimpara
+
+  escreva ("\n")
+
+  media <- soma / 10 
+  escreva ("Media: ", media)
+fimalgoritmo
